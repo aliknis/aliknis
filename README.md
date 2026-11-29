@@ -1,10 +1,8 @@
 # Hi, I'm Mohamed Ali Knis
 
-Runs NixOS on personal machines. Uses Git & GitHub daily. Comfortable in the terminal & CLI.
+Linux enthusiast and Neovim, Terraform and Docker lover. Obsessed with the terminal, keybinds and shortcuts, CLI tools and automation. Hate touching the mouse
 
-Interested in selfhosting. Some experience with Docker.
-
-Care about FOSS, security, and privacy. GrapheneOS user.
+I use NixOS on my laptop and GrapheneOS on my phone. I care about FOSS, security, and privacy, interested in self-hosting, and eager to learn more DevOps and cloud automation tools.
 
 ---
 
