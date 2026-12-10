@@ -13,7 +13,7 @@ I care about FOSS, security, and privacy, interested in self-hosting, and eager 
 
 ## Stats
 
-<img src="https://komarev.com/ghpvc/?username=aliknis&color=FE8019&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=aliknis&color=FE8019&style=flat-square"/>
 
 <p align="center">
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aliknis&theme=gruvbox" alt="Stats" />
